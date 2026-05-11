@@ -1,0 +1,60 @@
+<svg width="1400" height="420" viewBox="0 0 1400 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Areez Muhammed profile banner</title>
+  <desc id="desc">A dark technical banner with enterprise AI systems, model routing, evaluation, and governed agents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111F"/>
+      <stop offset="0.48" stop-color="#0E2733"/>
+      <stop offset="1" stop-color="#17210F"/>
+    </linearGradient>
+    <linearGradient id="line" x1="90" y1="40" x2="1310" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#58C7F3"/>
+      <stop offset="0.5" stop-color="#79E2A6"/>
+      <stop offset="1" stop-color="#F3C969"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.36 0 0 0 0 0.78 0 0 0 0 0.95 0 0 0 0.45 0"/>
+      <feBlend in="SourceGraphic" mode="screen"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="420" rx="30" fill="url(#bg)"/>
+  <path d="M76 324 C218 210 311 262 431 152 C560 35 667 96 764 210 C864 328 1015 288 1130 162 C1210 74 1290 88 1340 122" stroke="url(#line)" stroke-width="3" opacity="0.8" filter="url(#glow)"/>
+  <path d="M82 96 H300 M1060 328 H1308 M980 86 H1276" stroke="#D9F99D" stroke-width="1.5" opacity="0.35"/>
+
+  <g opacity="0.32">
+    <circle cx="160" cy="318" r="6" fill="#58C7F3"/>
+    <circle cx="336" cy="238" r="5" fill="#79E2A6"/>
+    <circle cx="560" cy="92" r="7" fill="#F3C969"/>
+    <circle cx="760" cy="208" r="5" fill="#58C7F3"/>
+    <circle cx="1036" cy="270" r="6" fill="#79E2A6"/>
+    <circle cx="1222" cy="92" r="7" fill="#F3C969"/>
+  </g>
+
+  <g transform="translate(92 74)">
+    <rect x="0" y="0" width="252" height="44" rx="22" fill="#FFFFFF" opacity="0.08"/>
+    <text x="24" y="29" fill="#BDEBFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="600">AI ENGINEER</text>
+  </g>
+
+  <text x="92" y="177" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="62" font-weight="800">Areez Muhammed</text>
+  <text x="94" y="226" fill="#D1FAE5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="500">production-style LLM systems for enterprise operations</text>
+
+  <g transform="translate(94 266)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="600">
+    <rect x="0" y="0" width="130" height="36" rx="18" fill="#0EA5E9" opacity="0.18"/>
+    <text x="22" y="24" fill="#BDEBFF">LLMOps</text>
+    <rect x="146" y="0" width="158" height="36" rx="18" fill="#22C55E" opacity="0.18"/>
+    <text x="168" y="24" fill="#CFFFD8">Agent Systems</text>
+    <rect x="322" y="0" width="130" height="36" rx="18" fill="#F59E0B" opacity="0.18"/>
+    <text x="344" y="24" fill="#FDE68A">Evals</text>
+    <rect x="470" y="0" width="176" height="36" rx="18" fill="#14B8A6" opacity="0.18"/>
+    <text x="492" y="24" fill="#A7F3D0">Industrial AI</text>
+  </g>
+
+  <g transform="translate(1012 148)">
+    <rect x="0" y="0" width="252" height="136" rx="20" fill="#020617" opacity="0.55" stroke="#93C5FD" stroke-opacity="0.28"/>
+    <text x="24" y="39" fill="#E0F2FE" font-family="Consolas, Menlo, monospace" font-size="16">quality_gate: pass</text>
+    <text x="24" y="70" fill="#BBF7D0" font-family="Consolas, Menlo, monospace" font-size="16">traces: enabled</text>
+    <text x="24" y="101" fill="#FDE68A" font-family="Consolas, Menlo, monospace" font-size="16">tools: governed</text>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg width="1400" height="360" viewBox="0 0 1400 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Areez Muhammed work map</title>
+  <desc id="desc">A visual map showing AI engineering work across enterprise AI, developer tools, healthcare, accessibility, finance, web and data science.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1400" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#EEF7F0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="90" y1="50" x2="1260" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0284C7"/>
+      <stop offset="0.5" stop-color="#16A34A"/>
+      <stop offset="1" stop-color="#CA8A04"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="360" rx="26" fill="url(#panel)"/>
+  <rect x="42" y="40" width="1316" height="280" rx="22" fill="#FFFFFF" stroke="#CBD5E1"/>
+
+  <g stroke="url(#accent)" stroke-width="2" opacity="0.5">
+    <path d="M690 178 L270 92"/>
+    <path d="M690 178 L408 270"/>
+    <path d="M690 178 L690 72"/>
+    <path d="M690 178 L690 286"/>
+    <path d="M690 178 L982 92"/>
+    <path d="M690 178 L1116 270"/>
+  </g>
+
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <circle cx="690" cy="178" r="62" fill="#0F172A"/>
+    <text x="690" y="168" text-anchor="middle" fill="#F8FAFC" font-size="20" font-weight="800">Enterprise</text>
+    <text x="690" y="195" text-anchor="middle" fill="#BBF7D0" font-size="18" font-weight="700">AI Systems</text>
+
+    <g transform="translate(128 58)">
+      <rect width="284" height="70" rx="18" fill="#E0F2FE"/>
+      <text x="142" y="30" text-anchor="middle" fill="#075985" font-size="18" font-weight="800">Developer Tools</text>
+      <text x="142" y="53" text-anchor="middle" fill="#0F172A" font-size="14">graphify, google-cli, openclaw</text>
+    </g>
+
+    <g transform="translate(260 236)">
+      <rect width="296" height="70" rx="18" fill="#DCFCE7"/>
+      <text x="148" y="30" text-anchor="middle" fill="#166534" font-size="18" font-weight="800">Healthcare + Access</text>
+      <text x="148" y="53" text-anchor="middle" fill="#0F172A" font-size="14">NHS, accessibility advisor</text>
+    </g>
+
+    <g transform="translate(558 42)">
+      <rect width="264" height="70" rx="18" fill="#FEF3C7"/>
+      <text x="132" y="30" text-anchor="middle" fill="#92400E" font-size="18" font-weight="800">LLMOps + Evals</text>
+      <text x="132" y="53" text-anchor="middle" fill="#0F172A" font-size="14">routing, traces, quality gates</text>
+    </g>
+
+    <g transform="translate(554 250)">
+      <rect width="272" height="70" rx="18" fill="#ECFDF5"/>
+      <text x="136" y="30" text-anchor="middle" fill="#047857" font-size="18" font-weight="800">Industrial AI</text>
+      <text x="136" y="53" text-anchor="middle" fill="#0F172A" font-size="14">maintenance, reliability, KPIs</text>
+    </g>
+
+    <g transform="translate(858 58)">
+      <rect width="248" height="70" rx="18" fill="#EDE9FE"/>
+      <text x="124" y="30" text-anchor="middle" fill="#5B21B6" font-size="18" font-weight="800">Agents</text>
+      <text x="124" y="53" text-anchor="middle" fill="#0F172A" font-size="14">MCP, approvals, audit logs</text>
+    </g>
+
+    <g transform="translate(966 236)">
+      <rect width="300" height="70" rx="18" fill="#FCE7F3"/>
+      <text x="150" y="30" text-anchor="middle" fill="#9D174D" font-size="18" font-weight="800">Product + Data</text>
+      <text x="150" y="53" text-anchor="middle" fill="#0F172A" font-size="14">finance, web apps, dashboards</text>
+    </g>
+  </g>
+</svg>
