@@ -1,0 +1,20 @@
+name: Update drill log
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build.py drill
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git add assets scripts/contributions.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update drill log"
+          git push
