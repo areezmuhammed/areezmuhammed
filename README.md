@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-m-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/hero-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Areez Muhammed, AI engineer. What can Areez build? Four claims are kept with evidence from real projects. A fifth, 10x rockstar ninja, is struck out: no evidence.">
+  <img src="./assets/hero-light.svg" width="100%" alt="Areez Muhammed, AI engineer. What can Areez build? Four claims are kept with evidence from real projects. A fifth, UK has the best weather in the world, is struck out: no evidence.">
 </picture>
 
 I work on AI for places where a wrong answer costs something: maintenance, spares, engineering documents and company data. Calling the model is the easy part. Most of my work is everything that decides whether its answer can be trusted.
@@ -57,4 +57,4 @@ Smaller public demos of the same ideas. The first two use simulated models and t
 
 ## Get in touch
 
-I'm interested in AI engineer, applied AI and forward-deployed roles. [Message me on LinkedIn](https://www.linkedin.com/in/areez-muhammed-841500224/).
+[Message me on LinkedIn](https://www.linkedin.com/in/areez-muhammed-841500224/).

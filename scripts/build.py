@@ -141,9 +141,9 @@ def hero(c, narrow):
         at += 1.25
     # the claim that fails
     y += 4 if narrow else 12
-    fake = "Areez is a 10x rockstar ninja."
+    fake = "UK has the best weather in the world."
     b.append(lp.wipe(at, 0.7, text(m + 28, round(y, 1), fake, size, c["mute"])))
-    fw = 242 if narrow else 256
+    fw = 306 if narrow else 324
     b.append(lp.draw(at + 1.5, 0.35, path(f"M{m + 24} {round(y - 6, 1)}H{m + 32 + fw}", c["sig"], 2.6, 'pathLength="1"')))
     sx, sy = (m + 28, round(y + 14, 1)) if narrow else (m + 28 + fw + 22, round(y - 24, 1))
     b.append(lp.show(at + 1.1, f'<g transform="rotate(-3 {sx + 62} {sy + 16})">' + rect(sx, sy, 124, 32, c["bg"], c["sig"], 3)
@@ -151,7 +151,7 @@ def hero(c, narrow):
     b.append(lp.show(at + 2.4, text(m, h - 28, "4 sentences kept. 1 dropped.", 16, c["ok"], 600)))
     return svg(w, h, c, "Areez Muhammed, AI engineer",
                "What can Areez build? Question answering that cites every sentence; vision pipelines that turn PDF manuals into parts lists; "
-               "approval workflows that keep people in charge; data tools that fail safely. A fifth claim, 10x rockstar ninja, is struck out: no evidence.",
+               "approval workflows that keep people in charge; data tools that fail safely. A fifth claim, UK has the best weather in the world, is struck out: no evidence.",
                "".join(b), "".join(lp.css))
 
 
